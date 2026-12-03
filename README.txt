@@ -1,0 +1,1 @@
+AutoGuard Home redesign using your original Porsche, Ferrari, Lamborghini photos. Open index.html to preview. This is a frontend identity and homepage preview; PHP, MySQL, registration, other pages and testing are not implemented in this package. All images are included locally. Fonts use Google Fonts when connected; fallback fonts are provided.
