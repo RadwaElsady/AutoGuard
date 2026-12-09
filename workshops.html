@@ -1,0 +1,626 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Workshop Directory | AutoGuard</title>
+
+    <!-- BOOTSTRAP CSS -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- BOOTSTRAP ICONS -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- AUTOGUARD DESIGN -->
+
+    <link rel="stylesheet"
+          href="Assets/CSS/workshops.css">
+
+    
+
+</head>
+
+<body>
+
+    <!-- ====================================
+         NAVIGATION BAR
+    ===================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand"
+               href="/AutoGuard/owner_dashboard.php">
+
+                <img src="images/logo.png"
+                     class="site-logo"
+                     alt="AutoGuard Logo">
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#workshopNavbar"
+                    aria-controls="workshopNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="workshopNavbar">
+
+                <div class="navbar-nav ms-auto align-items-lg-center">
+
+                    <a href="/AutoGuard/owner_dashboard.php"
+                       class="nav-link"
+                       data-en="Dashboard"
+                       data-ar="لوحة التحكم">
+
+                        Dashboard
+
+                    </a>
+
+                    <a href="/AutoGuard/vehicles.php"
+                       class="nav-link"
+                       data-en="My Vehicles"
+                       data-ar="عربياتي">
+
+                        My Vehicles
+
+                    </a>
+
+                    <a href="/AutoGuard/diagnosis.php"
+                       class="nav-link"
+                       data-en="Diagnosis"
+                       data-ar="التشخيص">
+
+                        Diagnosis
+
+                    </a>
+
+                    <a href="/AutoGuard/maintenance.php"
+                       class="nav-link"
+                       data-en="Maintenance"
+                       data-ar="الصيانة">
+
+                        Maintenance
+
+                    </a>
+
+                    <a href="/AutoGuard/safety.php"
+                       class="nav-link"
+                       data-en="Safety Guides"
+                       data-ar="دليل الطوارئ">
+
+                        Safety Guides
+
+                    </a>
+
+                    <a href="/AutoGuard/workshops.php"
+                       class="nav-link active"
+                       data-en="Workshops"
+                       data-ar="الورش">
+
+                        Workshops
+
+                    </a>
+
+                    <!-- LANGUAGE SWITCH -->
+
+                    <button type="button"
+                            class="language-btn"
+                            id="languageToggle"
+                            aria-label="Switch language">
+
+                        <i class="bi bi-globe2"></i>
+
+                        <span id="languageLabel">AR</span>
+
+                    </button>
+
+                    <a href="/AutoGuard/logout.php"
+                       class="nav-link"
+                       data-en="Logout"
+                       data-ar="تسجيل الخروج">
+
+                        Logout
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- ====================================
+             HERO SECTION
+        ===================================== -->
+
+        <section class="directory-hero">
+
+            <div class="container">
+
+                <div class="section-kicker">
+
+                    <span class="accent-line"></span>
+
+                    <span data-en="AUTOGUARD / SERVICE DIRECTORY"
+                          data-ar="أوتو جارد / دليل الصيانة">
+
+                        AUTOGUARD / SERVICE DIRECTORY
+
+                    </span>
+
+                </div>
+
+                <div class="row align-items-end gy-4">
+
+                    <div class="col-lg-8">
+
+                        <h1>
+
+                            <span data-en="FIND THE RIGHT"
+                                  data-ar="دور على">
+
+                                FIND THE RIGHT
+
+                            </span>
+
+                            <span class="accent-text"
+                                  data-en="SERVICE."
+                                  data-ar="خدمة الصيانة.">
+
+                                SERVICE.
+
+                            </span>
+
+                        </h1>
+
+                        <p data-en="Search for automotive service centers by governorate and service type."
+                           data-ar="ابحث عن مراكز صيانة السيارات حسب المحافظة ونوع الخدمة.">
+
+                            Search for automotive service centers
+                            by governorate and service type.
+
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-4">
+
+                        <div class="hero-index">
+
+                            <i class="bi bi-tools"></i>
+
+                            <div>
+
+                                <strong data-en="SERVICE DIRECTORY"
+                                        data-ar="دليل خدمات السيارات">
+
+                                    SERVICE DIRECTORY
+
+                                </strong>
+
+                                <span data-en="SEARCH / FILTER / EXPLORE"
+                                      data-ar="بحث / تصفية / استعراض">
+
+                                    SEARCH / FILTER / EXPLORE
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             WORKSHOPS DIRECTORY
+        ===================================== -->
+
+        <section class="directory-section">
+
+            <div class="container">
+
+                <div class="directory-heading">
+
+                    <div>
+
+                        <div class="section-kicker light-kicker">
+
+                            <span class="accent-line"></span>
+
+                            <span data-en="WORKSHOP SEARCH"
+                                  data-ar="البحث عن الورش">
+
+                                WORKSHOP SEARCH
+
+                            </span>
+
+                        </div>
+
+                        <h2 data-en="EXPLORE SERVICE OPTIONS"
+                            data-ar="استعرض خدمات الصيانة">
+
+                            EXPLORE SERVICE OPTIONS
+
+                        </h2>
+
+                    </div>
+
+                    <!-- RESULT COUNT -->
+
+                    <div class="result-count">
+
+                        <strong id="workshopCount">0</strong>
+
+                        <span data-en="RESULTS"
+                              data-ar="نتائج">
+
+                            RESULTS
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ====================================
+                     FILTER FORM
+                ===================================== -->
+
+                <form id="filterForm"
+                      class="filter-panel">
+
+                    <div class="row g-3 align-items-end">
+
+                        <!-- SEARCH BY NAME -->
+
+                        <div class="col-lg-4">
+
+                            <label for="searchInput"
+                                   class="form-label"
+                                   data-en="SEARCH BY NAME"
+                                   data-ar="ابحث بالاسم">
+
+                                SEARCH BY NAME
+
+                            </label>
+
+                            <input type="search"
+                                   id="searchInput"
+                                   class="form-control"
+                                   maxlength="100"
+                                   placeholder="Search workshop"
+                                   data-placeholder-en="Search workshop"
+                                   data-placeholder-ar="ابحث عن ورشة">
+
+                        </div>
+
+
+                        <!-- GOVERNORATE -->
+
+                        <div class="col-sm-6 col-lg-3">
+
+                            <label for="cityFilter"
+                                   class="form-label"
+                                   data-en="GOVERNORATE"
+                                   data-ar="المحافظة">
+
+                                GOVERNORATE
+
+                            </label>
+
+                            <select id="cityFilter"
+                                    class="form-select">
+
+                                <option value="all">
+
+                                    All governorates
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- SERVICE TYPE -->
+
+                        <div class="col-sm-6 col-lg-3">
+
+                            <label for="serviceFilter"
+                                   class="form-label"
+                                   data-en="SERVICE TYPE"
+                                   data-ar="نوع الخدمة">
+
+                                SERVICE TYPE
+
+                            </label>
+
+                            <select id="serviceFilter"
+                                    class="form-select">
+
+                                <option value="all"
+                                        data-en="All services"
+                                        data-ar="كل الخدمات">
+
+                                    All services
+
+                                </option>
+
+                                <option value="general"
+                                        data-en="General Maintenance"
+                                        data-ar="صيانة عامة">
+
+                                    General Maintenance
+
+                                </option>
+
+                                <option value="brakes"
+                                        data-en="Brake Service"
+                                        data-ar="صيانة فرامل">
+
+                                    Brake Service
+
+                                </option>
+
+                                <option value="tires"
+                                        data-en="Tire Service"
+                                        data-ar="صيانة إطارات">
+
+                                    Tire Service
+
+                                </option>
+
+                                <option value="electrical"
+                                        data-en="Electrical Service"
+                                        data-ar="كهرباء سيارات">
+
+                                    Electrical Service
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- RESET FILTERS -->
+
+                        <div class="col-lg-2">
+
+                            <button type="reset"
+                                    class="reset-filters">
+
+                                <i class="bi bi-arrow-counterclockwise"></i>
+
+                                <span data-en="RESET"
+                                      data-ar="مسح الفلاتر">
+
+                                    RESET
+
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+
+                <!-- ====================================
+                     WORKSHOP DATA NOTICE
+                ===================================== -->
+
+                <div class="demo-banner">
+
+                    <i class="bi bi-info-circle"></i>
+
+                    <span data-en="PUBLIC DIRECTORY SAMPLE: Contact details are based on public listings. Always confirm the phone number, service and availability before visiting."
+                          data-ar="عينة من دليل ورش منشور: بيانات الاتصال مبنية على قوائم عامة. تأكد دائمًا من رقم الهاتف والخدمة ومواعيد العمل قبل الزيارة.">
+
+                        PUBLIC DIRECTORY SAMPLE:
+                        Contact details are based on public listings.
+                        Always confirm the phone number,
+                        service and availability before visiting.
+
+                    </span>
+
+                </div>
+
+
+                <!-- ====================================
+                     WORKSHOP RESULTS FROM MYSQL
+                ===================================== -->
+
+                <div id="workshopsList"
+                     class="row g-4"></div>
+
+
+                <!-- ====================================
+                     EMPTY STATE
+                ===================================== -->
+
+                <div id="emptyState"
+                     class="empty-state"
+                     hidden>
+
+                    <i class="bi bi-search"></i>
+
+                    <h3 data-en="NO MATCHING WORKSHOPS"
+                        data-ar="مفيش ورش مطابقة">
+
+                        NO MATCHING WORKSHOPS
+
+                    </h3>
+
+                    <p data-en="Try a different governorate or service type."
+                       data-ar="جرب محافظة أو نوع صيانة مختلف.">
+
+                        Try a different governorate
+                        or service type.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             RELATED SERVICES
+        ===================================== -->
+
+        <section class="related-section">
+
+            <div class="container">
+
+                <div class="row gy-4 align-items-center">
+
+                    <!-- TEXT -->
+
+                    <div class="col-lg-8">
+
+                        <span class="related-kicker"
+                              data-en="NOT SURE WHAT IS WRONG?"
+                              data-ar="مش عارف المشكلة إيه؟">
+
+                            NOT SURE WHAT IS WRONG?
+
+                        </span>
+
+                        <h2 data-en="UNDERSTAND THE PROBLEM FIRST."
+                            data-ar="افهم المشكلة الأول.">
+
+                            UNDERSTAND THE PROBLEM FIRST.
+
+                        </h2>
+
+                        <p data-en="Use Diagnosis Lab for preliminary analysis. For immediate danger, prioritize safety instructions and emergency assistance."
+                           data-ar="استخدم التشخيص المبدئي لفهم المشكلة. وفي حالة الخطر الفوري، اتبع تعليمات السلامة واطلب المساعدة.">
+
+                            Use Diagnosis Lab for preliminary analysis.
+                            For immediate danger,
+                            prioritize safety instructions
+                            and emergency assistance.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- CORRECT SERVICE BUTTONS -->
+
+                    <div class="col-lg-4 related-actions">
+
+                        <!-- RED BUTTON: DIAGNOSIS -->
+
+                        <a href="/AutoGuard/diagnosis.php"
+                           class="related-btn">
+
+                            <span data-en="OPEN DIAGNOSIS"
+                                  data-ar="افتح التشخيص">
+
+                                OPEN DIAGNOSIS
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right"></i>
+
+                        </a>
+
+
+                        <!-- SECOND BUTTON: SAFETY -->
+
+                        <a href="/AutoGuard/safety.php"
+                           class="related-link">
+
+                            <span data-en="SAFETY GUIDES"
+                                  data-ar="دليل الطوارئ">
+
+                                SAFETY GUIDES
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ====================================
+         FOOTER
+    ===================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <span>
+                © 2026 AUTOGUARD
+            </span>
+
+            <span data-en="WORKSHOP CONTACT DIRECTORY"
+                  data-ar="دليل التواصل مع الورش">
+
+                WORKSHOP CONTACT DIRECTORY
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- WORKSHOP DIRECTORY JAVASCRIPT -->
+
+    <script src="Assets/JS/workshops.js"></script>
+
+</body>
+</html>

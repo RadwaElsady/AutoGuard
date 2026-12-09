@@ -1,0 +1,525 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Diagnosis | AutoGuard</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Diagnosis Styles -->
+    <link rel="stylesheet"
+          href="Assets/CSS/diagnosis.Css">
+
+    
+
+</head>
+
+<body>
+
+    <!-- ========================================
+         NAVIGATION BAR
+    ========================================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark diagnosis-navigation">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold"
+               href="owner_dashboard.php">
+                AUTOGUARD
+            </a>
+
+            <!-- Mobile Menu -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="mainNavbar">
+
+                <div class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+                    <a class="nav-link"
+                       href="owner_dashboard.php"
+                       data-en="Dashboard"
+                       data-ar="لوحة التحكم">
+                        Dashboard
+                    </a>
+
+                    <a class="nav-link"
+                       href="vehicles.php"
+                       data-en="My Vehicles"
+                       data-ar="عربياتي">
+                        My Vehicles
+                    </a>
+
+                    <a class="nav-link active"
+                       href="diagnosis.php"
+                       data-en="Diagnosis"
+                       data-ar="التشخيص">
+                        Diagnosis
+                    </a>
+
+                    <a class="nav-link"
+                       href="maintenance.php"
+                       data-en="Maintenance"
+                       data-ar="الصيانة">
+                        Maintenance
+                    </a>
+
+                    <a class="nav-link"
+                       href="safety.php"
+                       data-en="Safety Guides"
+                       data-ar="دليل الطوارئ">
+                        Safety Guides
+                    </a>
+
+                    <!-- Language Button -->
+                    <button type="button"
+                            id="languageToggle"
+                            class="language-btn">
+
+                        <i class="bi bi-globe2"></i>
+                        <span id="languageLabel">AR</span>
+                    </button>
+
+                    <a class="nav-link"
+                       href="logout.php"
+                       data-en="Logout"
+                       data-ar="خروج">
+                        Logout
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- ========================================
+         HERO SECTION - LAMBORGHINI
+    ========================================= -->
+
+    <section class="diagnosis-top">
+
+        <div class="container">
+
+            <div class="row align-items-center gy-4">
+
+                <!-- Hero Text -->
+                <div class="col-lg-7">
+
+                    <div class="small-title">
+                        AUTOGUARD / DIAGNOSIS LAB
+                    </div>
+
+                    <h1>
+
+                        <span data-en="UNDERSTAND"
+                              data-ar="افهم">
+                            UNDERSTAND
+                        </span>
+
+                        <span class="red-text"
+                              data-en="YOUR CAR."
+                              data-ar="مشكلة عربيتك.">
+                            YOUR CAR.
+                        </span>
+
+                    </h1>
+
+                    <p data-en="Answer a few simple questions about your vehicle. AutoGuard compares your answers with predefined diagnostic rules."
+                       data-ar="جاوب على شوية أسئلة بسيطة عن عربيتك، وأوتو جارد هيقارن إجاباتك بقواعد تشخيص محددة مسبقًا.">
+
+                        Answer a few simple questions about your vehicle.
+                        AutoGuard compares your answers with predefined
+                        diagnostic rules.
+
+                    </p>
+
+                </div>
+
+                <!-- Permanent Lamborghini Image -->
+                <div class="col-lg-5">
+
+                    <div class="diagnosis-hero-image">
+
+                        <img src="images/lamborghini.png"
+                             alt="Lamborghini Sports Car"
+                             loading="eager">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================
+         DIAGNOSIS WORKSPACE
+    ========================================= -->
+
+    <main class="diagnosis-workspace">
+
+        <div class="container diagnosis-content-container">
+
+            <form id="diagnosisForm">
+
+                <!-- ====================================
+                     STEP 01 - SELECT VEHICLE
+                ===================================== -->
+
+                <section class="diagnosis-box">
+
+                    <span class="box-number">
+                        01 / VEHICLE
+                    </span>
+
+                    <h2 data-en="SELECT YOUR VEHICLE"
+                        data-ar="اختار عربيتك">
+                        SELECT YOUR VEHICLE
+                    </h2>
+
+                    <label for="diagnosisVehicle"
+                           data-en="SAVED VEHICLES"
+                           data-ar="العربيات المسجلة">
+                        SAVED VEHICLES
+                    </label>
+
+                    <select id="diagnosisVehicle"
+                            class="form-select"
+                            required>
+
+                        <option value="">
+                            Loading vehicles...
+                        </option>
+
+                    </select>
+
+                    <p id="vehicleMessage"
+                       class="message"
+                       role="status"></p>
+
+                    <a href="vehicles.php"
+                       class="secondary-link"
+                       data-en="+ ADD A VEHICLE"
+                       data-ar="+ إضافة عربية">
+                        + ADD A VEHICLE
+                    </a>
+
+                </section>
+
+                <!-- ====================================
+                     STEP 02 - MAIN PROBLEM
+                ===================================== -->
+
+                <section class="diagnosis-box">
+
+                    <span class="box-number">
+                        02 / MAIN PROBLEM
+                    </span>
+
+                    <h2 data-en="WHAT IS THE MAIN PROBLEM?"
+                        data-ar="إيه المشكلة الأساسية؟">
+                        WHAT IS THE MAIN PROBLEM?
+                    </h2>
+
+                    <label for="symptom"
+                           data-en="CHOOSE ONE CATEGORY"
+                           data-ar="اختار نوع المشكلة">
+                        CHOOSE ONE CATEGORY
+                    </label>
+
+                    <select id="symptom"
+                            class="form-select"
+                            required>
+
+                        <option value=""
+                                data-en="Select the main problem"
+                                data-ar="اختار المشكلة">
+                            Select the main problem
+                        </option>
+
+                        <option value="start"
+                                data-en="Engine Starting"
+                                data-ar="تشغيل المحرك">
+                            Engine Starting
+                        </option>
+
+                        <option value="heat"
+                                data-en="Engine Temperature"
+                                data-ar="حرارة المحرك">
+                            Engine Temperature
+                        </option>
+
+                        <option value="brakes"
+                                data-en="Brake System"
+                                data-ar="الفرامل">
+                            Brake System
+                        </option>
+
+                        <option value="tire"
+                                data-en="Tire Problem"
+                                data-ar="الكاوتش">
+                            Tire Problem
+                        </option>
+
+                        <option value="battery"
+                                data-en="Battery / Charging"
+                                data-ar="البطارية / الشحن">
+                            Battery / Charging
+                        </option>
+
+                        <option value="noise"
+                                data-en="Unusual Noise"
+                                data-ar="أصوات غير طبيعية">
+                            Unusual Noise
+                        </option>
+
+                    </select>
+
+                </section>
+
+                <!-- ====================================
+                     STEP 03 - OBSERVATION
+                ===================================== -->
+
+                <section class="diagnosis-box">
+
+                    <span class="box-number">
+                        03 / OBSERVATION
+                    </span>
+
+                    <h2 data-en="WHAT DID YOU NOTICE?"
+                        data-ar="إيه اللي لاحظته؟">
+                        WHAT DID YOU NOTICE?
+                    </h2>
+
+                    <p data-en="Choose the observation that best matches your vehicle."
+                       data-ar="اختار العرض الأقرب لحالة عربيتك.">
+
+                        Choose the observation that best
+                        matches your vehicle.
+
+                    </p>
+
+                    <label for="detail"
+                           data-en="SELECT THE SYMPTOM"
+                           data-ar="اختار العرض">
+                        SELECT THE SYMPTOM
+                    </label>
+
+                    <select id="detail"
+                            class="form-select"
+                            required
+                            disabled>
+
+                        <option value="">
+                            Select the main problem first
+                        </option>
+
+                    </select>
+
+                    <p id="diagnosisMessage"
+                       class="message"
+                       role="status"></p>
+
+                    <!-- Analyze Button -->
+                    <button type="submit"
+                            id="analyzeButton"
+                            class="diagnosis-button">
+
+                        <span data-en="ANALYZE SYMPTOMS"
+                              data-ar="تحليل الأعراض">
+                            ANALYZE SYMPTOMS
+                        </span>
+
+                        <i class="bi bi-arrow-up-right"></i>
+
+                    </button>
+
+                </section>
+
+            </form>
+
+            <!-- ========================================
+                 DIAGNOSIS RESULT
+            ========================================= -->
+
+            <section id="resultSection" hidden>
+
+                <!-- Safety Warning -->
+                <div id="resultSafety"
+                     class="safety-alert"
+                     hidden>
+
+                    <h3>
+
+                        <i class="bi bi-exclamation-triangle-fill"></i>
+
+                        <span data-en="SAFETY WARNING"
+                              data-ar="تحذير سلامة">
+                            SAFETY WARNING
+                        </span>
+
+                    </h3>
+
+                    <p id="warningText"></p>
+
+                    <a id="safetyLink"
+                       href="safety.php"
+                       class="btn btn-light"
+                       hidden>
+
+                        <span data-en="OPEN SAFETY GUIDE"
+                              data-ar="افتح دليل الطوارئ">
+                            OPEN SAFETY GUIDE
+                        </span>
+
+                    </a>
+
+                </div>
+
+                <!-- Preliminary Diagnosis -->
+                <div class="result-box">
+
+                    <span class="small-title"
+                          data-en="PRELIMINARY DIAGNOSIS"
+                          data-ar="نتيجة التشخيص المبدئي">
+                        PRELIMINARY DIAGNOSIS
+                    </span>
+
+                    <h2 id="resultTitle"></h2>
+
+                    <!-- Possible Cause -->
+                    <div class="result-item">
+
+                        <h3 data-en="POSSIBLE CAUSE"
+                            data-ar="السبب المحتمل">
+                            POSSIBLE CAUSE
+                        </h3>
+
+                        <p id="causeText"></p>
+
+                    </div>
+
+                    <!-- Reason -->
+                    <div class="result-item">
+
+                        <h3 data-en="WHY THIS RESULT?"
+                            data-ar="ليه ظهرت النتيجة؟">
+                            WHY THIS RESULT?
+                        </h3>
+
+                        <p id="reasonText"></p>
+
+                    </div>
+
+                    <!-- Recommended Action -->
+                    <div class="result-item">
+
+                        <h3 data-en="RECOMMENDED ACTION"
+                            data-ar="الخطوة المقترحة">
+                            RECOMMENDED ACTION
+                        </h3>
+
+                        <p id="actionText"></p>
+
+                    </div>
+
+                    <!-- Disclaimer -->
+                    <div class="result-note"
+                         data-en="This is a preliminary rule-based result, not a confirmed mechanical diagnosis. Consult a qualified mechanic when necessary."
+                         data-ar="دي نتيجة مبدئية مبنية على قواعد ثابتة، ومش تشخيص ميكانيكي مؤكد. استشر فني متخصص عند الحاجة.">
+
+                        This is a preliminary rule-based result,
+                        not a confirmed mechanical diagnosis.
+                        Consult a qualified mechanic when necessary.
+
+                    </div>
+
+                    <!-- Save Diagnosis -->
+                    <button type="button"
+                            id="saveDiagnosisButton"
+                            class="diagnosis-button"
+                            disabled>
+
+                        <i class="bi bi-floppy"></i>
+
+                        <span data-en="SAVE DIAGNOSIS"
+                              data-ar="حفظ التشخيص">
+                            SAVE DIAGNOSIS
+                        </span>
+
+                    </button>
+
+                    <p id="saveMessage"
+                       class="message"
+                       role="status"></p>
+
+                    <!-- Reset -->
+                    <button type="button"
+                            id="resetButton"
+                            class="reset-button">
+
+                        <i class="bi bi-arrow-counterclockwise"></i>
+
+                        <span data-en="START AGAIN"
+                              data-ar="ابدأ من جديد">
+                            START AGAIN
+                        </span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="site-footer">
+
+        <div class="container d-flex justify-content-between">
+
+            <span>© 2026 AUTOGUARD</span>
+            <span>RULE-BASED DIAGNOSIS</span>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="Assets/JS/diagnosis.js"></script>
+
+</body>
+</html>

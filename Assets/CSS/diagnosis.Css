@@ -1,0 +1,1086 @@
+
+/* ==========================================
+   AUTOGUARD - HYBRID DIAGNOSIS
+========================================== */
+
+/* ==========================================
+   GENERAL SETTINGS
+========================================== */
+
+:root {
+    --dark: #141719;
+    --panel: #252C30;
+    --red: #B9473E;
+    --silver: #A9B0B5;
+    --pearl: #ECEBE7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+}
+
+body {
+    margin: 0;
+    background: var(--dark);
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+a:focus-visible,
+button:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 3px;
+}
+
+/* ==========================================
+   NAVIGATION BAR
+========================================== */
+
+.navbar {
+    padding: 9px 0;
+    background: #141719;
+    border-bottom: 1px solid #363D40;
+    z-index: 1030;
+}
+
+.site-logo {
+    display: block;
+    width: 205px;
+    height: 62px;
+    object-fit: contain;
+}
+
+.navbar .navbar-nav {
+    gap: 12px;
+}
+
+.navbar .nav-link {
+    color: #C0C7CA;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #FFFFFF;
+}
+
+.language-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: transparent;
+    border: 1px solid #586165;
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+/* ==========================================
+   ORIGINAL HERO STYLES
+========================================== */
+
+.diagnosis-hero {
+    padding: 76px 0;
+    background: linear-gradient(
+        125deg,
+        #141719,
+        #272E31
+    );
+}
+
+.eyebrow,
+.section-kicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--silver);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.red-line {
+    width: 30px;
+    height: 2px;
+    background: var(--red);
+    flex-shrink: 0;
+}
+
+.diagnosis-hero h1 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 27px 0;
+    font-size: clamp(35px, 4.2vw, 60px);
+    font-weight: 900;
+    line-height: 1.12;
+}
+
+.silver-text {
+    color: var(--silver);
+}
+
+.diagnosis-hero p {
+    max-width: 600px;
+    color: #B5BEC2;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero-info {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: 16px;
+    color: #C5CCCF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.hero-info i {
+    color: var(--red);
+    font-size: 21px;
+}
+
+.hero-photo {
+    padding: 8px;
+    border: 1px solid #515B60;
+    background: #2D3437;
+}
+
+.ferrari-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ==========================================
+   EMERGENCY SHORTCUT
+========================================== */
+
+.emergency-shortcut {
+    background: #202528;
+    border-top: 1px solid #343C40;
+    border-bottom: 1px solid #343C40;
+    padding: 26px 0;
+}
+
+.emergency-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.emergency-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.emergency-text > i {
+    color: #D16F65;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.emergency-text strong {
+    font-size: 14px;
+}
+
+.emergency-text p {
+    max-width: 690px;
+    margin: 8px 0 0;
+    color: #BCC4C8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.emergency-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    padding: 14px 18px;
+    background: transparent;
+    border: 1px solid #AD615A;
+    color: #F0ABA4;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.emergency-btn:hover {
+    color: white;
+    border-color: white;
+}
+
+/* ==========================================
+   WORKSPACE
+========================================== */
+
+.workspace-section {
+    padding: 85px 0 100px;
+    background: var(--pearl);
+    color: #141719;
+}
+
+.workspace-section .section-kicker {
+    color: #697276;
+}
+
+.workspace-section > .container > h2 {
+    margin: 19px 0 15px;
+    font-size: clamp(29px, 3.5vw, 44px);
+    font-weight: 900;
+}
+
+.section-description {
+    max-width: 700px;
+    color: #667176;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* ==========================================
+   MODE SWITCH
+========================================== */
+
+.mode-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.mode-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 52px;
+    padding: 15px 20px;
+    border: 1px solid #C8CFCC;
+    background: #F8F8F5;
+    color: #343C40;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.mode-btn i {
+    font-size: 19px;
+}
+
+.mode-btn.active {
+    background: #252C30;
+    border-color: #252C30;
+    color: white;
+}
+
+.mode-btn.active i {
+    color: #D47D75;
+}
+
+/* ==========================================
+   FORM PANELS
+========================================== */
+
+.workspace-panel {
+    width: 100%;
+    max-width: 900px;
+    margin-top: 24px;
+    padding: 36px;
+    background: #252C30;
+    border: 1px solid #4A5458;
+    color: white;
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    color: #A5AFB4;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.panel-heading i {
+    color: #D4776F;
+    font-size: 23px;
+}
+
+.workspace-panel h3 {
+    font-size: clamp(22px, 2.5vw, 31px);
+    font-weight: 900;
+    line-height: 1.25;
+}
+
+.workspace-panel > p {
+    max-width: 650px;
+    margin: 15px 0 27px;
+    color: #B6C0C4;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 12px;
+    color: #E5E9EA;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.description-input,
+.workspace-panel .form-select {
+    width: 100%;
+    padding: 16px;
+    background: #171D20;
+    border: 1px solid #586369;
+    border-radius: 3px;
+    color: white;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.description-input {
+    min-height: 165px;
+    resize: vertical;
+}
+
+.description-input::placeholder {
+    color: #919CA1;
+}
+
+.description-input:focus,
+.workspace-panel .form-select:focus {
+    background: #171D20;
+    border-color: var(--red);
+    color: white;
+    box-shadow: 0 0 0 2px rgba(185, 71, 62, 0.2);
+}
+
+.workspace-panel .form-select {
+    min-height: 54px;
+    color-scheme: dark;
+}
+
+.workspace-panel .form-select option {
+    color: white;
+    background: #171D20;
+}
+
+.workspace-panel .form-select:disabled {
+    opacity: 0.6;
+}
+
+.second-label {
+    margin-top: 26px;
+}
+
+.input-hint {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+    color: #AAB3B7;
+    font-size: 12px;
+}
+
+.form-message {
+    margin: 18px 0 0;
+    color: #FFB9B3;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.form-message:empty {
+    display: none;
+}
+
+.analyze-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 53px;
+    margin-top: 25px;
+    padding: 15px 23px;
+    background: var(--red);
+    border: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.analyze-btn:hover {
+    background: #A43E36;
+}
+
+.analyze-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.small-btn {
+    min-height: 45px;
+    padding: 12px 17px;
+}
+
+/* ==========================================
+   CLARIFICATION
+========================================== */
+
+.clarification-panel {
+    margin-top: 28px;
+    padding: 25px;
+    background: #333C40;
+    border-inline-start: 3px solid var(--red);
+}
+
+.question-badge {
+    margin-bottom: 14px;
+    color: #E69A92;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.clarification-panel h4 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.clarification-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.clarification-choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid #677277;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.clarification-choice:has(input:checked) {
+    border-color: #E18D84;
+    background: #453737;
+}
+
+.clarification-choice input {
+    accent-color: var(--red);
+}
+
+/* ==========================================
+   RESULT
+========================================== */
+
+.result-section {
+    max-width: 900px;
+    margin-top: 36px;
+}
+
+.result-safety {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    margin-bottom: 16px;
+    padding: 25px;
+    background: #F8DCD7;
+    border-inline-start: 5px solid var(--red);
+}
+
+.result-safety > i {
+    color: #A6382F;
+    font-size: 27px;
+    flex-shrink: 0;
+}
+
+.result-safety strong {
+    color: #892F29;
+    font-size: 16px;
+}
+
+.result-safety p {
+    margin: 9px 0 0;
+    color: #683C37;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.result-panel {
+    padding: 35px;
+    background: #FAFAF7;
+    border: 1px solid #CCD3CF;
+}
+
+.result-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #9A443D;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.result-top i {
+    font-size: 24px;
+}
+
+.result-panel > h2 {
+    margin: 22px 0 28px;
+    font-size: clamp(22px, 3vw, 31px);
+    font-weight: 900;
+}
+
+.result-detail {
+    margin-bottom: 23px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #D8DEDA;
+}
+
+.result-detail h3 {
+    color: #9C443C;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.result-detail p {
+    margin: 11px 0 0;
+    color: #4F595D;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.uncertainty-note {
+    font-size: 13px;
+    font-weight: 700;
+    color: #3A4347;
+    line-height: 1.8;
+}
+
+.safety-result-btn,
+.reset-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    margin: 18px 12px 0 0;
+    padding: 13px 18px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.safety-result-btn {
+    background: var(--red);
+    color: white;
+}
+
+.safety-result-btn:hover {
+    background: #A43E36;
+    color: white;
+}
+
+.reset-btn {
+    border: 1px solid #B97D77;
+    background: transparent;
+    color: #9B433B;
+}
+
+.demo-note {
+    margin: 25px 0 0;
+    color: #758084;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.site-footer {
+    padding: 27px 0;
+    background: #111415;
+    border-top: 1px solid #343B3F;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #92999D;
+    font-size: 11px;
+}
+
+/* ==========================================
+   ORIGINAL RESPONSIVE STYLES
+========================================== */
+
+@media (max-width: 991px) {
+
+    .navbar .navbar-nav {
+        padding: 20px 0;
+        align-items: flex-start !important;
+    }
+
+    .diagnosis-hero {
+        padding: 55px 0;
+    }
+
+    .emergency-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .workspace-section {
+        padding: 65px 0;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .site-logo {
+        width: 155px;
+        height: 50px;
+    }
+
+    .diagnosis-hero h1 {
+        font-size: 37px;
+    }
+
+    .mode-btn {
+        width: 100%;
+    }
+
+    .workspace-panel,
+    .result-panel {
+        padding: 23px 19px;
+    }
+
+    .clarification-panel,
+    .result-safety {
+        padding: 18px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* =========================================================
+   STYLES MOVED FROM diagnosis.html (same rules, unchanged)
+   ========================================================= */
+
+/* ========================================
+   PAGE BASICS
+========================================= */
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    background: #ecebe7;
+    color: #171a1c;
+}
+
+/* ========================================
+   HERO SECTION
+========================================= */
+
+.diagnosis-top {
+    background: #171a1c;
+    color: #ffffff;
+    padding: 68px 0;
+}
+
+.diagnosis-top h1 {
+    font-size: clamp(34px, 5vw, 60px);
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.diagnosis-top p {
+    color: #b5b9bc;
+    max-width: 650px;
+    line-height: 1.9;
+}
+
+.diagnosis-hero-image {
+    background: #111517;
+    border: 1px solid #424a4e;
+    overflow: hidden;
+}
+
+.diagnosis-hero-image img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.red-text {
+    color: #bb493f;
+}
+
+.small-title {
+    color: #bb493f;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+/* ========================================
+   DIAGNOSIS FORM
+========================================= */
+
+.diagnosis-workspace {
+    padding: 65px 0 90px;
+}
+
+.diagnosis-box {
+    background: #252a2d;
+    color: #ffffff;
+    border: 1px solid #424a4e;
+    padding: 35px;
+    margin-bottom: 24px;
+}
+
+.box-number {
+    color: #aeb5b8;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.diagnosis-box h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin: 18px 0;
+}
+
+.diagnosis-box p {
+    color: #b5bfc3;
+}
+
+.diagnosis-box label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 18px 0 10px;
+}
+
+.diagnosis-box .form-select {
+    background-color: #161b1d;
+    color: #ffffff;
+    border: 1px solid #566064;
+    border-radius: 2px;
+    min-height: 54px;
+}
+
+.diagnosis-box .form-select:focus {
+    border-color: #bb493f;
+    box-shadow: 0 0 0 2px #bb493f33;
+}
+
+.form-select option {
+    background: #161b1d;
+    color: #ffffff;
+}
+
+/* ========================================
+   BUTTONS AND MESSAGES
+========================================= */
+
+.diagnosis-button {
+    background: #bb493f;
+    color: #ffffff;
+    border: 0;
+    padding: 17px 28px;
+    font-size: 13px;
+    font-weight: 800;
+    width: 100%;
+    margin-top: 24px;
+}
+
+.diagnosis-button:hover {
+    background: #a43b32;
+}
+
+.diagnosis-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.message {
+    margin-top: 12px;
+    color: #ff9b91;
+    font-size: 13px;
+}
+
+.secondary-link {
+    display: inline-block;
+    color: #bb493f;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.reset-button {
+    background: transparent;
+    border: 1px solid #4b5358;
+    color: #252a2d;
+    padding: 13px 22px;
+    margin-top: 18px;
+}
+
+/* ========================================
+   DIAGNOSIS RESULTS
+========================================= */
+
+.safety-alert {
+    background: #6e251f;
+    border: 2px solid #d75c51;
+    color: #ffffff;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.safety-alert h3 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.safety-alert p {
+    color: #ffffff;
+    line-height: 1.8;
+}
+
+.result-box {
+    background: #ffffff;
+    border: 1px solid #d6d6d2;
+    padding: 35px;
+}
+
+.result-box h2 {
+    font-weight: 900;
+    margin: 18px 0 25px;
+}
+
+.result-item {
+    border-top: 1px solid #dddddd;
+    padding: 20px 0;
+}
+
+.result-item h3 {
+    color: #ac4138;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.result-item p {
+    line-height: 1.8;
+}
+
+.result-note {
+    padding: 18px;
+    background: #f1f0ed;
+    color: #51565a;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   NAVIGATION AND FOOTER
+========================================= */
+
+.site-footer {
+    background: #131719;
+    color: #9aa1a5;
+    padding: 25px 0;
+}
+
+.language-btn {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #62696d;
+    padding: 7px 13px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 767px) {
+    .diagnosis-hero-image img {
+        height: 230px;
+    }
+}
+
+@media (max-width: 600px) {
+    .diagnosis-box,
+    .result-box {
+        padding: 22px;
+    }
+}
+
+/* Style moved from diagnosis.html element attribute */
+.diagnosis-navigation {
+    background: #171a1c;
+}
+
+/* Style moved from diagnosis.html element attribute */
+.diagnosis-content-container {
+    max-width: 900px;
+}
+
+/* ==========================================
+   CURRENT DIAGNOSIS PAGE - HERO FIX
+   Lamborghini Image + Heading
+========================================== */
+
+/*
+   These selectors match diagnosis.html.
+
+   These rules are kept at the end so the image
+   size and hero typography override older rules.
+*/
+
+.diagnosis-top {
+    padding: 55px 0 !important;
+    overflow: hidden;
+}
+
+.diagnosis-top .row {
+    align-items: center;
+}
+
+.diagnosis-top h1 {
+    font-size: clamp(30px, 3.3vw, 48px) !important;
+    line-height: 1.18 !important;
+    font-weight: 900;
+    margin: 18px 0 !important;
+    overflow-wrap: normal;
+    white-space: normal;
+}
+
+.diagnosis-top p {
+    max-width: 570px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   LAMBORGHINI IMAGE
+========================================== */
+
+.diagnosis-hero-image {
+    width: 100%;
+    max-width: 440px;
+    margin-inline: auto;
+    padding: 0;
+    background: #171a1c;
+    border: none !important;
+    overflow: hidden;
+}
+
+.diagnosis-hero-image img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: 270px;
+    object-fit: contain !important;
+    object-position: center;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991px) {
+
+    .diagnosis-top {
+        padding: 42px 0 !important;
+    }
+
+    .diagnosis-top h1 {
+        font-size: clamp(30px, 5vw, 44px) !important;
+    }
+
+    .diagnosis-hero-image {
+        max-width: 400px;
+    }
+
+    .diagnosis-hero-image img {
+        max-height: 250px;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 576px) {
+
+    .diagnosis-top {
+        padding: 35px 0 !important;
+    }
+
+    .diagnosis-top h1 {
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+    }
+
+    .diagnosis-top p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .diagnosis-hero-image {
+        max-width: 100%;
+    }
+
+    .diagnosis-hero-image img {
+        max-height: 220px;
+    }
+}

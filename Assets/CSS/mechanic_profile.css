@@ -1,0 +1,394 @@
+
+/* ======================================
+   AUTOGUARD - MECHANIC PROFILE
+   TITANIUM PERFORMANCE
+====================================== */
+
+:root {
+    --black: #141719;
+    --graphite: #343B40;
+    --silver: #A9B0B5;
+    --pearl: #ECEBE7;
+    --red: #B9473E;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.profile-header {
+    background: #141719;
+    border-bottom: 1px solid #34393D;
+    padding: 12px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.profile-logo {
+    width: 190px;
+    max-width: 100%;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logout-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 19px;
+    border: 1px solid #596166;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.logout-btn:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: white;
+}
+
+/* HERO */
+
+.profile-hero {
+    padding: 75px 0 65px;
+    border-bottom: 1px solid #343B40;
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            #303438 0%,
+            transparent 45%
+        ),
+        #141719;
+}
+
+.small-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--silver);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.accent-line {
+    width: 30px;
+    height: 2px;
+    background: var(--red);
+}
+
+.profile-hero h1 {
+    margin: 25px 0 20px;
+    font-size: clamp(34px, 5vw, 58px);
+    font-weight: 900;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.accent-text {
+    color: var(--red);
+}
+
+.profile-hero p {
+    max-width: 600px;
+    color: #B0B7BB;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.account-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 20px;
+    padding: 12px 18px;
+    background: #252B2E;
+    border: 1px solid #50575B;
+    color: #D5DBDE;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.account-badge i {
+    color: var(--red);
+}
+
+/* PAGE CONTENT */
+
+.profile-section {
+    padding: 75px 0 90px;
+}
+
+.profile-card,
+.info-card {
+    padding: 36px;
+    background: #252B2E;
+    border: 1px solid #50575B;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--silver);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.card-top i {
+    color: var(--red);
+    font-size: 23px;
+}
+
+.profile-card h2,
+.info-card h2 {
+    margin: 26px 0 12px;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.card-description,
+.info-card > p {
+    margin-bottom: 28px;
+    color: #A9B0B5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FORM */
+
+.form-label {
+    margin-bottom: 10px;
+    color: #E2E6E8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.form-control,
+.form-select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 15px;
+    background: #191D1F;
+    border: 1px solid #535B60;
+    border-radius: 3px;
+    color: white;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #191D1F;
+    border-color: var(--red);
+    color: white;
+    box-shadow: 0 0 0 2px rgba(185, 71, 62, 0.15);
+}
+
+.form-select {
+    color-scheme: dark;
+}
+
+.form-select option {
+    background: #191D1F;
+    color: white;
+}
+
+.field-note {
+    display: block;
+    margin-top: 9px;
+    color: #A9B0B5;
+    font-size: 12px;
+}
+
+/* SAVE */
+
+.save-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    min-height: 51px;
+    padding: 14px 20px;
+    background: var(--red);
+    border: none;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background: #D15C52;
+}
+
+/* MESSAGES */
+
+.success-message,
+.error-message {
+    margin: 20px 0;
+    padding: 14px 17px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.success-message {
+    background: #24392F;
+    border: 1px solid #547C63;
+    color: #D2F3DC;
+}
+
+.error-message {
+    background: #482B2B;
+    border: 1px solid #9F514B;
+    color: #FFD4D0;
+}
+
+/* SIDE PANEL */
+
+.info-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #475055;
+}
+
+.info-line span {
+    color: #A9B0B5;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.info-line strong {
+    color: white;
+    font-size: 13px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.directory-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 16px;
+    border: 1px solid var(--red);
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.directory-link:hover {
+    background: var(--red);
+    color: white;
+}
+
+.future-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 22px;
+    padding: 20px;
+    background: #1E2326;
+    border-left: 3px solid var(--red);
+    color: var(--silver);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.future-note i {
+    color: var(--red);
+    font-size: 19px;
+}
+
+.future-note p {
+    margin: 0;
+}
+
+/* FOOTER */
+
+.profile-footer {
+    background: #111415;
+    border-top: 1px solid #363C40;
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    color: #899197;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+
+    .profile-logo {
+        width: 145px;
+        height: 50px;
+    }
+
+    .logout-btn {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .profile-hero {
+        padding: 50px 0;
+    }
+
+    .profile-section {
+        padding: 45px 0 60px;
+    }
+
+    .profile-card,
+    .info-card {
+        padding: 25px 20px;
+    }
+
+    .profile-card h2,
+    .info-card h2 {
+        font-size: 23px;
+    }
+
+    .info-line {
+        flex-direction: column;
+    }
+
+    .info-line strong {
+        text-align: left;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}

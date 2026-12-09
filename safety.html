@@ -1,0 +1,835 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Safety Guides | AutoGuard</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- AutoGuard Safety Design -->
+    <link rel="stylesheet"
+          href="Assets/CSS/safety.css">
+
+    
+
+</head>
+
+<body>
+
+    <!-- ====================================
+         NAVIGATION BAR
+    ===================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top"
+         id="safetyNav">
+
+        <div class="container">
+
+            <a class="navbar-brand"
+               href="owner_dashboard.php">
+
+                <img src="images/logo.png"
+                     alt="AutoGuard Logo"
+                     class="site-logo">
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#safetyNavbar"
+                    aria-controls="safetyNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="safetyNavbar">
+
+                <div class="navbar-nav ms-auto align-items-lg-center">
+
+                    <a class="nav-link"
+                       href="owner_dashboard.php"
+                       data-en="Dashboard"
+                       data-ar="لوحة التحكم">
+                        Dashboard
+                    </a>
+
+                    <a class="nav-link"
+                       href="vehicles.php"
+                       data-en="My Vehicles"
+                       data-ar="عربياتي">
+                        My Vehicles
+                    </a>
+
+                    <a class="nav-link"
+                       href="diagnosis.php"
+                       data-en="Diagnosis"
+                       data-ar="التشخيص">
+                        Diagnosis
+                    </a>
+
+                    <a class="nav-link"
+                       href="maintenance.php"
+                       data-en="Maintenance"
+                       data-ar="الصيانة">
+                        Maintenance
+                    </a>
+
+                    <a class="nav-link"
+                       href="workshops.php"
+                       data-en="Workshops"
+                       data-ar="الورش">
+                        Workshops
+                    </a>
+
+                    <a class="nav-link active"
+                       href="safety.php"
+                       data-en="Safety Guides"
+                       data-ar="دليل الطوارئ">
+                        Safety Guides
+                    </a>
+
+                    <!-- LANGUAGE SWITCH -->
+
+                    <button type="button"
+                            class="language-btn"
+                            id="languageToggle"
+                            aria-label="Switch language">
+
+                        <i class="bi bi-globe2"></i>
+
+                        <span id="languageLabel">AR</span>
+
+                    </button>
+
+                    <a class="nav-link"
+                       href="logout.php"
+                       data-en="Logout"
+                       data-ar="تسجيل الخروج">
+                        Logout
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- ====================================
+             SAFETY HERO
+        ===================================== -->
+
+        <section class="safety-hero">
+
+            <div class="container">
+
+                <div class="emergency-heading">
+
+                    <div class="emergency-heading-copy">
+
+                        <div class="hero-kicker">
+
+                            <span class="pulse-dot"></span>
+
+                            <span data-en="AUTOGUARD / SAFETY RESPONSE"
+                                  data-ar="أوتو جارد / الاستجابة للطوارئ">
+
+                                AUTOGUARD / SAFETY RESPONSE
+
+                            </span>
+
+                        </div>
+
+                        <h1>
+
+                            <span data-en="YOUR SAFETY."
+                                  data-ar="سلامتك">
+                                YOUR SAFETY.
+                            </span>
+
+                            <span data-en="COMES FIRST."
+                                  data-ar="أولًا.">
+                                COMES FIRST.
+                            </span>
+
+                        </h1>
+
+                        <p data-en="Choose an emergency situation and find immediate safety guidance. No diagnostic questions."
+                           data-ar="اختار حالة الطوارئ وشوف خطوات السلامة مباشرة، من غير أسئلة تشخيص.">
+
+                            Choose an emergency situation and
+                            find immediate safety guidance.
+                            No diagnostic questions.
+
+                        </p>
+
+                        <a href="#emergencyNumbers"
+                           class="hero-emergency-link">
+
+                            <i class="bi bi-telephone-fill"></i>
+
+                            <span data-en="VIEW EMERGENCY NUMBERS"
+                                  data-ar="شوف أرقام الطوارئ">
+
+                                VIEW EMERGENCY NUMBERS
+
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                    <div class="emergency-mark"
+                         aria-hidden="true">
+
+                        <i class="bi bi-shield-exclamation"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             URGENT SAFETY WARNING
+        ===================================== -->
+
+        <section class="urgent-section">
+
+            <div class="container">
+
+                <div class="urgent-panel">
+
+                    <div class="urgent-icon">
+
+                        <i class="bi bi-exclamation-triangle-fill"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong data-en="IMMEDIATE DANGER?"
+                                data-ar="فيه خطر فوري؟">
+
+                            IMMEDIATE DANGER?
+
+                        </strong>
+
+                        <p data-en="If there is fire, serious injury or immediate danger, get to a safe place if possible and contact emergency services. Do not attempt dangerous repairs."
+                           data-ar="لو فيه حريق أو إصابة خطيرة أو خطر فوري، انتقل لمكان آمن لو ده ممكن واتصل بالطوارئ. متحاولش تعمل إصلاحات خطرة.">
+
+                            If there is fire, serious injury
+                            or immediate danger, get to a
+                            safe place if possible and contact
+                            emergency services.
+                            Do not attempt dangerous repairs.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             EMERGENCY CONTACT NUMBERS
+        ===================================== -->
+
+        <section class="emergency-contacts"
+                 id="emergencyNumbers">
+
+            <div class="container">
+
+                <div class="section-kicker">
+
+                    <span class="section-line"></span>
+
+                    <span data-en="QUICK CONTACTS"
+                          data-ar="اتصال سريع">
+
+                        QUICK CONTACTS
+
+                    </span>
+
+                </div>
+
+                <div class="contacts-header">
+
+                    <div>
+
+                        <h2 data-en="EMERGENCY NUMBERS"
+                            data-ar="أرقام الطوارئ">
+
+                            EMERGENCY NUMBERS
+
+                        </h2>
+
+                        <p data-en="Egypt emergency contacts. Tap a number to open your phone dialer."
+                           data-ar="أرقام الطوارئ في مصر. اضغط على الرقم لفتح الاتصال من الموبايل.">
+
+                            Egypt emergency contacts.
+                            Tap a number to open your phone dialer.
+
+                        </p>
+
+                    </div>
+
+                    <span class="country-label">
+
+                        <i class="bi bi-geo-alt"></i>
+                        EGYPT
+
+                    </span>
+
+                </div>
+
+                <div class="row g-3">
+
+                    <!-- GENERAL EMERGENCY -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="tel:112"
+                           class="emergency-call">
+
+                            <i class="bi bi-telephone-fill"></i>
+
+                            <strong dir="ltr">112</strong>
+
+                            <span data-en="GENERAL EMERGENCY"
+                                  data-ar="الطوارئ العامة">
+
+                                GENERAL EMERGENCY
+
+                            </span>
+
+                            <span class="call-action">
+
+                                <span data-en="CALL NOW"
+                                      data-ar="اتصل الآن">
+                                    CALL NOW
+                                </span>
+
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                    <!-- AMBULANCE -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="tel:123"
+                           class="emergency-call">
+
+                            <i class="bi bi-heart-pulse-fill"></i>
+
+                            <strong dir="ltr">123</strong>
+
+                            <span data-en="AMBULANCE"
+                                  data-ar="الإسعاف">
+                                AMBULANCE
+                            </span>
+
+                            <span class="call-action">
+
+                                <span data-en="CALL NOW"
+                                      data-ar="اتصل الآن">
+                                    CALL NOW
+                                </span>
+
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                    <!-- POLICE -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="tel:122"
+                           class="emergency-call">
+
+                            <i class="bi bi-shield-fill"></i>
+
+                            <strong dir="ltr">122</strong>
+
+                            <span data-en="POLICE"
+                                  data-ar="الشرطة">
+                                POLICE
+                            </span>
+
+                            <span class="call-action">
+
+                                <span data-en="CALL NOW"
+                                      data-ar="اتصل الآن">
+                                    CALL NOW
+                                </span>
+
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                    <!-- FIRE SERVICE -->
+
+                    <div class="col-6 col-lg-3">
+
+                        <a href="tel:180"
+                           class="emergency-call">
+
+                            <i class="bi bi-fire"></i>
+
+                            <strong dir="ltr">180</strong>
+
+                            <span data-en="FIRE SERVICE"
+                                  data-ar="المطافئ">
+                                FIRE SERVICE
+                            </span>
+
+                            <span class="call-action">
+
+                                <span data-en="CALL NOW"
+                                      data-ar="اتصل الآن">
+                                    CALL NOW
+                                </span>
+
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             SAFETY GUIDE SELECTION
+        ===================================== -->
+
+        <section class="guides-section"
+                 id="guides">
+
+            <div class="container">
+
+                <div class="section-kicker">
+
+                    <span class="section-line"></span>
+
+                    <span data-en="EMERGENCY GUIDANCE"
+                          data-ar="إرشادات الطوارئ">
+
+                        EMERGENCY GUIDANCE
+
+                    </span>
+
+                </div>
+
+                <h2 data-en="CHOOSE YOUR SITUATION"
+                    data-ar="اختار حالة الطوارئ">
+
+                    CHOOSE YOUR SITUATION
+
+                </h2>
+
+                <p data-en="Select one situation to view practical safety steps."
+                   data-ar="اختار حالة واحدة عشان تشوف خطوات التصرف الآمن.">
+
+                    Select one situation to view
+                    practical safety steps.
+
+                </p>
+
+                <div class="row g-4">
+
+                    <!-- 01: SMOKE OR FIRE -->
+
+                    <div class="col-md-6 col-xl-4">
+
+                        <button type="button"
+                                class="guide-card"
+                                data-guide="smoke"
+                                aria-pressed="false">
+
+                            <span class="guide-index">01</span>
+
+                            <i class="bi bi-fire guide-main-icon"></i>
+
+                            <span class="guide-name"
+                                  data-en="SMOKE OR FIRE"
+                                  data-ar="دخان أو حريق">
+
+                                SMOKE OR FIRE
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right guide-arrow"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- 02: BRAKE PROBLEM -->
+
+                    <div class="col-md-6 col-xl-4">
+
+                        <button type="button"
+                                class="guide-card"
+                                data-guide="brakes"
+                                aria-pressed="false">
+
+                            <span class="guide-index">02</span>
+
+                            <i class="bi bi-exclamation-octagon guide-main-icon"></i>
+
+                            <span class="guide-name"
+                                  data-en="BRAKE PROBLEM"
+                                  data-ar="مشكلة في الفرامل">
+
+                                BRAKE PROBLEM
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right guide-arrow"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- 03: ENGINE OVERHEATING -->
+
+                    <div class="col-md-6 col-xl-4">
+
+                        <button type="button"
+                                class="guide-card"
+                                data-guide="overheat"
+                                aria-pressed="false">
+
+                            <span class="guide-index">03</span>
+
+                            <i class="bi bi-thermometer-high guide-main-icon"></i>
+
+                            <span class="guide-name"
+                                  data-en="ENGINE OVERHEATING"
+                                  data-ar="سخونة المحرك">
+
+                                ENGINE OVERHEATING
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right guide-arrow"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- 04: TIRE PROBLEM -->
+
+                    <div class="col-md-6 col-xl-4">
+
+                        <button type="button"
+                                class="guide-card"
+                                data-guide="tire"
+                                aria-pressed="false">
+
+                            <span class="guide-index">04</span>
+
+                            <i class="bi bi-circle guide-main-icon"></i>
+
+                            <span class="guide-name"
+                                  data-en="FLAT OR DAMAGED TIRE"
+                                  data-ar="كاوتش نايم أو تالف">
+
+                                FLAT OR DAMAGED TIRE
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right guide-arrow"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- 05: CAR BREAKDOWN -->
+
+                    <div class="col-md-6 col-xl-4">
+
+                        <button type="button"
+                                class="guide-card"
+                                data-guide="breakdown"
+                                aria-pressed="false">
+
+                            <span class="guide-index">05</span>
+
+                            <i class="bi bi-car-front-fill guide-main-icon"></i>
+
+                            <span class="guide-name"
+                                  data-en="CAR BREAKDOWN"
+                                  data-ar="تعطل العربية">
+
+                                CAR BREAKDOWN
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right guide-arrow"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- 06: BATTERY PROBLEM -->
+
+                    <div class="col-md-6 col-xl-4">
+
+                        <button type="button"
+                                class="guide-card"
+                                data-guide="battery"
+                                aria-pressed="false">
+
+                            <span class="guide-index">06</span>
+
+                            <i class="bi bi-battery-half guide-main-icon"></i>
+
+                            <span class="guide-name"
+                                  data-en="BATTERY PROBLEM"
+                                  data-ar="مشكلة البطارية">
+
+                                BATTERY PROBLEM
+
+                            </span>
+
+                            <i class="bi bi-arrow-up-right guide-arrow"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ====================================
+                     SELECTED GUIDE RESULT
+                ===================================== -->
+
+                <section id="guideResult"
+                         class="guide-result"
+                         aria-live="polite"
+                         hidden>
+
+                    <div class="result-header">
+
+                        <div class="result-tag">
+
+                            <i class="bi bi-shield-check"></i>
+
+                            <span data-en="SAFETY ACTION PLAN"
+                                  data-ar="خطة التصرف الآمن">
+
+                                SAFETY ACTION PLAN
+
+                            </span>
+
+                        </div>
+
+                        <button type="button"
+                                id="closeGuide"
+                                class="close-btn"
+                                aria-label="Close guide">
+
+                            <i class="bi bi-x-lg"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- TITLE FROM JAVASCRIPT -->
+
+                    <h3 id="guideTitle"></h3>
+
+                    <!-- WARNING -->
+
+                    <div class="guide-warning-box">
+
+                        <i class="bi bi-exclamation-triangle-fill"></i>
+
+                        <p id="guideWarning"></p>
+
+                    </div>
+
+                    <!-- STEPS -->
+
+                    <h4 data-en="WHAT TO DO NOW"
+                        data-ar="تعمل إيه دلوقتي؟">
+
+                        WHAT TO DO NOW
+
+                    </h4>
+
+                    <ol id="guideSteps"
+                        class="guide-steps"></ol>
+
+                    <!-- DISCLAIMER -->
+
+                    <div class="guide-footer-note">
+
+                        <i class="bi bi-info-circle"></i>
+
+                        <span data-en="General safety guidance only. Emergency services and qualified professionals take priority."
+                              data-ar="دي إرشادات عامة فقط. الأولوية للطوارئ والمتخصصين.">
+
+                            General safety guidance only.
+                            Emergency services and qualified
+                            professionals take priority.
+
+                        </span>
+
+                    </div>
+
+                    <!-- EMERGENCY CONTACT LINK -->
+
+                    <div class="result-contact-link">
+
+                        <i class="bi bi-telephone-fill"></i>
+
+                        <a href="#emergencyNumbers"
+                           data-en="VIEW EMERGENCY CONTACTS"
+                           data-ar="عرض أرقام الطوارئ">
+
+                            VIEW EMERGENCY CONTACTS
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ====================================
+                     RETURN TO DIAGNOSIS
+                ===================================== -->
+
+                <div class="diagnosis-back">
+
+                    <div>
+
+                        <strong data-en="SAFE NOW, BUT WANT TO UNDERSTAND THE FAULT?"
+                                data-ar="الموقف آمن وعايز تفهم العطل؟">
+
+                            SAFE NOW, BUT WANT TO UNDERSTAND THE FAULT?
+
+                        </strong>
+
+                        <p data-en="Use Diagnosis Lab for preliminary analysis after the immediate safety concern is resolved."
+                           data-ar="استخدم صفحة التشخيص المبدئي بعد ما تتأكد إن مفيش خطر فوري.">
+
+                            Use Diagnosis Lab for preliminary
+                            analysis after the immediate
+                            safety concern is resolved.
+
+                        </p>
+
+                    </div>
+
+                    <a href="diagnosis.php"
+                       class="diagnosis-back-link">
+
+                        <span data-en="GO TO DIAGNOSIS"
+                              data-ar="افتح التشخيص">
+
+                            GO TO DIAGNOSIS
+
+                        </span>
+
+                        <i class="bi bi-arrow-up-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ====================================
+         FOOTER
+    ===================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <span>© 2026 AUTOGUARD</span>
+
+            <span data-en="EMERGENCY SAFETY GUIDANCE"
+                  data-ar="إرشادات سلامة الطوارئ">
+
+                EMERGENCY SAFETY GUIDANCE
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AUTOGUARD SAFETY LOGIC -->
+
+    <script src="Assets/JS/safety.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+
+# ==========================================
+# AUTOGUARD - APACHE CONFIGURATION
+# ==========================================
+
+Options -Indexes
+
+DirectoryIndex index.php index.html
+
+RewriteEngine On
+
+# ==========================================
+# REDIRECT PROTECTED HTML PAGES TO PHP
+# ==========================================
+
+RewriteRule ^vehicles\.html$ vehicles.php [R=302,L,NC]
+RewriteRule ^diagnosis\.html$ diagnosis.php [R=302,L,NC]
+RewriteRule ^maintenance\.html$ maintenance.php [R=302,L,NC]
+RewriteRule ^workshops\.html$ workshops.php [R=302,L,NC]
+RewriteRule ^safety\.html$ safety.php [R=302,L,NC]
+
+# ==========================================
+# PROTECT INTERNAL PROJECT FILES
+# ==========================================
+
+<FilesMatch "^(\.env|database.*\.sql|SETUP_DATABASE\.sql|composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>
+
+# DISABLE ACCESS TO CONFIGURATION FILES
+<FilesMatch "^\.ht">
+    Require all denied
+</FilesMatch>
+
+# ==========================================
+# SECURITY HEADERS
+# ==========================================
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>

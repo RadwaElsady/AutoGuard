@@ -1,0 +1,304 @@
+/* =========================================================
+   STYLES MOVED FROM owner_dashboard.php (same rules, unchanged)
+   ========================================================= */
+
+/* ======================================
+           AUTOGUARD - TITANIUM PERFORMANCE
+        ====================================== */
+
+        :root {
+            --black: #141719;
+            --graphite: #343B40;
+            --silver: #A9B0B5;
+            --pearl: #ECEBE7;
+            --red: #B9473E;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: var(--black);
+            color: var(--white);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* HEADER */
+
+        .dashboard-header {
+            background: #141719;
+            border-bottom: 1px solid #34393D;
+            padding: 12px 0;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .dashboard-logo {
+            width: 190px;
+            max-width: 100%;
+            height: 60px;
+            object-fit: contain;
+        }
+
+        .logout-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 12px 19px;
+            color: white;
+            border: 1px solid #596166;
+            font-size: 12px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .logout-btn:hover {
+            background: var(--red);
+            border-color: var(--red);
+            color: white;
+        }
+
+        /* HERO */
+
+        .dashboard-hero {
+            padding: 75px 0 65px;
+            border-bottom: 1px solid #343B40;
+            background:
+                radial-gradient(
+                    circle at 80% 40%,
+                    #303438 0%,
+                    transparent 45%
+                ),
+                #141719;
+        }
+
+        .small-label {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--silver);
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .accent-line {
+            width: 30px;
+            height: 2px;
+            background: var(--red);
+        }
+
+        .dashboard-hero h1 {
+            margin: 25px 0 20px;
+            font-size: clamp(34px, 5vw, 58px);
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .accent-text {
+            color: var(--red);
+        }
+
+        .welcome-name {
+            color: var(--pearl);
+            overflow-wrap: anywhere;
+        }
+
+        .dashboard-hero p {
+            max-width: 600px;
+            color: #B0B7BB;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .account-type {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-top: 20px;
+            padding: 12px 18px;
+            background: #252B2E;
+            border: 1px solid #50575B;
+            color: #D5DBDE;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .account-type i {
+            color: var(--red);
+            font-size: 17px;
+        }
+
+        /* SERVICES */
+
+        .services-section {
+            padding: 75px 0 90px;
+        }
+
+        .section-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--silver);
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .services-section h2 {
+            margin: 22px 0 12px;
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 900;
+        }
+
+        .section-description {
+            margin-bottom: 35px;
+            color: #A9B0B5;
+            font-size: 14px;
+        }
+
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-height: 255px;
+            padding: 28px;
+            background: #252B2E;
+            border: 1px solid #50575B;
+            color: white;
+            transition: 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--red);
+            color: white;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-top i {
+            color: var(--red);
+            font-size: 31px;
+        }
+
+        .card-number {
+            color: #899197;
+            font-size: 12px;
+        }
+
+        .service-card h3 {
+            margin: 30px 0 12px;
+            font-size: 19px;
+            font-weight: 900;
+        }
+
+        .service-card p {
+            margin: 0;
+            color: #A9B0B5;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .card-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+            padding-top: 25px;
+            color: #D6DBDE;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .card-bottom i {
+            color: var(--red);
+            font-size: 19px;
+        }
+
+        /* NOTICE */
+
+        .dashboard-notice {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            margin-top: 35px;
+            padding: 20px;
+            background: #1E2326;
+            border-left: 3px solid var(--red);
+            color: #A9B0B5;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .dashboard-notice i {
+            color: var(--red);
+            font-size: 20px;
+        }
+
+        /* FOOTER */
+
+        .dashboard-footer {
+            padding: 25px 0;
+            background: #111415;
+            border-top: 1px solid #363C40;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            color: #899197;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 575px) {
+
+            .dashboard-logo {
+                width: 145px;
+                height: 50px;
+            }
+
+            .logout-btn {
+                padding: 10px 12px;
+                font-size: 11px;
+            }
+
+            .dashboard-hero {
+                padding: 50px 0;
+            }
+
+            .services-section {
+                padding: 50px 0 65px;
+            }
+
+            .service-card {
+                min-height: 235px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+            }
+        }

@@ -1,0 +1,170 @@
+/* =========================================================
+   STYLES MOVED FROM history.php (same rules, unchanged)
+   ========================================================= */
+
+:root {
+            --black: #141719;
+            --dark: #252b2e;
+            --red: #b9473e;
+            --silver: #abb2b6;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            background: var(--black);
+            color: #fff;
+            font-family: Arial, sans-serif;
+        }
+
+        a { text-decoration: none; }
+
+        .navbar {
+            background: #171b1e;
+            border-bottom: 1px solid #444b50;
+        }
+
+        .navbar-brand {
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: white;
+        }
+
+        .nav-link { color: #ddd; }
+
+        .nav-link:hover { color: #fff; }
+
+        .language-btn {
+            color: white;
+            background: transparent;
+            border: 1px solid #777;
+            padding: 7px 15px;
+        }
+
+        .history-hero {
+            padding: 65px 0 45px;
+            background: linear-gradient(
+                115deg,
+                #141719,
+                #30363a
+            );
+            border-bottom: 1px solid #444b50;
+        }
+
+        .eyebrow {
+            color: var(--red);
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-weight: 900;
+            font-size: clamp(34px, 5vw, 55px);
+            margin: 20px 0;
+        }
+
+        .accent { color: #d25b50; }
+
+        .muted { color: var(--silver); }
+
+        .history-main { padding: 45px 0 80px; }
+
+        .stat-card {
+            height: 100%;
+            background: var(--dark);
+            border: 1px solid #4c5358;
+            padding: 24px;
+        }
+
+        .stat-card .stat-label {
+            color: var(--silver);
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .stat-card strong {
+            display: block;
+            margin-top: 12px;
+            font-size: 27px;
+        }
+
+        .section-heading {
+            font-size: 26px;
+            font-weight: 900;
+            margin: 45px 0 20px;
+        }
+
+        .history-card {
+            background: var(--dark);
+            border: 1px solid #4c5358;
+            border-left: 4px solid var(--red);
+            padding: 25px;
+            margin-bottom: 18px;
+            overflow-wrap: anywhere;
+        }
+
+        .history-card h3 {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+
+        .history-card p {
+            line-height: 1.8;
+            color: #d0d4d6;
+        }
+
+        .history-date {
+            color: #abb2b6;
+            font-size: 13px;
+        }
+
+        .history-type {
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: #e86b61;
+            font-weight: bold;
+        }
+
+        .danger-note {
+            background: #642924;
+            padding: 14px;
+            color: white !important;
+            border: 1px solid #bc554c;
+        }
+
+        .empty-state {
+            background: var(--dark);
+            border: 1px dashed #626b70;
+            padding: 26px;
+            color: var(--silver);
+        }
+
+        .action-link {
+            display: inline-block;
+            background: var(--red);
+            color: white;
+            padding: 13px 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .action-link:hover {
+            background: #a13d34;
+            color: white;
+        }
+
+        .footer {
+            padding: 25px 0;
+            border-top: 1px solid #42484c;
+            color: var(--silver);
+        }
+
+        [hidden] { display: none !important; }
+
+        @media (max-width: 600px) {
+            .history-card { padding: 18px; }
+            .history-hero { padding: 40px 0; }
+        }

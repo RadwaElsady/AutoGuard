@@ -1,0 +1,461 @@
+
+/* AUTOGUARD - MY VEHICLES */
+
+:root {
+    --black: #141719;
+    --graphite: #343B40;
+    --silver: #A9B0B5;
+    --pearl: #ECEBE7;
+    --red: #B9473E;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 3px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #141719;
+    border-bottom: 1px solid #34393D;
+    padding: 9px 0;
+}
+
+.site-logo {
+    display: block;
+    width: 220px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.navbar .nav-link {
+    color: #C0C5C8;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--white);
+}
+
+.language-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 13px;
+    background: transparent;
+    border: 1px solid #596064;
+    color: white;
+    font-size: 12px;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 17px;
+    background: var(--red);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.back-btn:hover {
+    background: #D15C52;
+    color: white;
+}
+
+/* INTRO */
+
+.page-intro {
+    padding: 90px 0 80px;
+    background:
+        radial-gradient(circle at 75% 40%, #303438, transparent 45%),
+        #141719;
+    border-bottom: 1px solid #363C40;
+}
+
+.small-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--silver);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.accent-line {
+    display: inline-block;
+    width: 30px;
+    height: 2px;
+    background: var(--red);
+    flex-shrink: 0;
+}
+
+.page-intro h1 {
+    font-size: clamp(40px, 5vw, 68px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin: 22px 0;
+}
+
+.silver-text {
+    color: var(--silver);
+}
+
+.page-intro p {
+    color: #AFB7BB;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 540px;
+}
+
+.main-btn,
+.save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    border: none;
+    background: var(--red);
+    color: white;
+    padding: 15px 23px;
+    font-weight: 800;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.main-btn:hover,
+.save-btn:hover {
+    background: #D15C52;
+}
+
+/* ADD VEHICLE FORM */
+
+.form-section {
+    background: #1D2225;
+    padding: 45px 0;
+}
+
+.form-panel {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    border: 1px solid #4B5357;
+    background: #292F32;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.panel-label {
+    color: var(--silver);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.panel-header h2 {
+    font-size: 27px;
+    font-weight: 900;
+    margin-top: 12px;
+}
+
+.close-btn {
+    border: 1px solid #60686C;
+    background: transparent;
+    color: white;
+    padding: 8px 12px;
+}
+
+.form-label {
+    color: #E2E6E8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.form-control {
+    min-height: 49px;
+    border: 1px solid #555D61;
+    border-radius: 3px;
+    background: #171B1D;
+    color: white;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #929A9E;
+}
+
+.form-control:focus {
+    background: #171B1D;
+    color: white;
+    border-color: var(--red);
+    box-shadow: 0 0 0 2px rgba(185, 71, 62, 0.2);
+}
+
+.form-message {
+    color: #F4A9A3;
+    font-size: 13px;
+    margin: 0;
+}
+
+.form-message:empty {
+    display: none;
+}
+
+.save-btn {
+    width: 100%;
+    justify-content: space-between;
+}
+
+/* GARAGE LIST */
+
+.garage-section {
+    padding: 85px 0 100px;
+    background: var(--pearl);
+    color: var(--black);
+    min-height: 430px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.section-header .small-label {
+    color: #6B7378;
+}
+
+.section-header h2 {
+    margin: 18px 0 0;
+    font-size: clamp(30px, 3.5vw, 44px);
+    font-weight: 900;
+}
+
+.counter-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 95px;
+    padding: 12px 20px;
+    border: 1px solid #C7CCCB;
+}
+
+.counter-box #vehicleCount {
+    font-size: 29px;
+    font-weight: 900;
+}
+
+.counter-box span:last-child {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #687175;
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+    padding: 55px 25px;
+    text-align: center;
+    background: #F8F8F5;
+    border: 1px dashed #B6BCBA;
+}
+
+.empty-icon {
+    font-size: 48px;
+    color: var(--red);
+    margin-bottom: 15px;
+}
+
+.empty-state h3 {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.empty-state p {
+    margin: 15px auto 0;
+    max-width: 460px;
+    color: #6D7579;
+    font-size: 14px;
+}
+
+/* VEHICLE CARDS */
+
+.vehicle-card {
+    height: 100%;
+    padding: 27px;
+    background: #F8F8F5;
+    border: 1px solid #CFD3D1;
+}
+
+.vehicle-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.vehicle-card-top i {
+    color: var(--red);
+    font-size: 32px;
+}
+
+.vehicle-card-number {
+    color: #858D90;
+    font-size: 12px;
+}
+
+.vehicle-card h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 26px 0 17px;
+    overflow-wrap: anywhere;
+}
+
+.vehicle-details {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vehicle-details li {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #D9DDDA;
+    font-size: 13px;
+}
+
+.vehicle-details .detail-label {
+    color: #727B7F;
+}
+
+.vehicle-details .detail-value {
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.delete-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+    padding: 10px 15px;
+    color: #A93F38;
+    border: 1px solid #C58B86;
+    background: transparent;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.delete-btn:hover {
+    background: #F7E7E5;
+}
+
+.demo-note {
+    color: #747C80;
+    margin-top: 30px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #111415;
+    border-top: 1px solid #34393D;
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: #92999D;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding: 20px 0;
+        align-items: flex-start !important;
+    }
+
+    .page-intro {
+        padding: 65px 0;
+    }
+
+    .garage-section {
+        padding: 65px 0;
+    }
+}
+
+@media (max-width: 575px) {
+    .site-logo {
+        width: 155px;
+        height: 50px;
+    }
+
+    .page-intro h1 {
+        font-size: 39px;
+        letter-spacing: -1px;
+    }
+
+    .form-panel {
+        padding: 24px 19px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+    }
+
+    .counter-box {
+        min-width: 76px;
+        padding: 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}

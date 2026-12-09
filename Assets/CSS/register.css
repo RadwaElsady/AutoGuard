@@ -1,0 +1,606 @@
+
+/* ======================================
+   AUTOGUARD - REGISTER PAGE
+   TITANIUM PERFORMANCE
+====================================== */
+
+:root {
+    --black: #141719;
+    --graphite: #343B40;
+    --silver: #A9B0B5;
+    --pearl: #ECEBE7;
+    --red: #B9473E;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #141719;
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ======================================
+   HEADER / NAVBAR
+====================================== */
+
+.register-header,
+.navbar {
+    background: #141719;
+    border-bottom: 1px solid #34393D;
+    padding: 12px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.register-logo,
+.navbar-brand img {
+    width: 225px;
+    max-width: 100%;
+    height: 62px;
+    object-fit: contain;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.language-btn,
+#languageToggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 14px;
+    border: 1px solid #535B60;
+    background: transparent;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.language-btn:hover,
+#languageToggle:hover {
+    border-color: var(--red);
+    background: #252B2E;
+    color: white;
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #D6DBDE;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: white;
+}
+
+/* ======================================
+   REGISTER PAGE
+====================================== */
+
+.register-section,
+main.container.py-5 {
+    padding-top: 85px !important;
+    padding-bottom: 95px !important;
+    background:
+        radial-gradient(
+            circle at 25% 45%,
+            #303438 0%,
+            transparent 45%
+        ),
+        #141719;
+}
+
+/* ======================================
+   LEFT INTRO
+====================================== */
+
+.small-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--silver);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.accent-line {
+    width: 30px;
+    height: 2px;
+    background: var(--red);
+}
+
+.intro-content h1,
+main h1 {
+    margin-top: 28px;
+    font-size: clamp(35px, 4.2vw, 59px);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.intro-content h1 {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.silver-text {
+    color: var(--silver);
+}
+
+.accent-text {
+    color: var(--red);
+}
+
+.intro-content > p,
+main > .row p {
+    color: #B0B7BB;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.intro-content > p {
+    max-width: 470px;
+    margin-top: 28px;
+}
+
+.benefit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    color: #CFD4D6;
+    font-size: 14px;
+}
+
+.benefit i {
+    color: var(--red);
+    font-size: 19px;
+}
+
+/* ======================================
+   REGISTER CARD
+====================================== */
+
+.register-card,
+#registerForm {
+    max-width: 525px;
+    margin-left: auto;
+    padding: 40px;
+    background: #252B2E;
+    border: 1px solid #50575B !important;
+    border-radius: 3px !important;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.18);
+}
+
+#registerForm {
+    max-width: 100%;
+    margin-left: 0;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--silver);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.card-top i {
+    color: var(--red);
+    font-size: 23px;
+}
+
+.register-card h2,
+#registerForm h2 {
+    margin-top: 26px;
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+}
+
+.form-description {
+    margin: 12px 0 27px;
+    color: #A9B0B5;
+    font-size: 14px;
+}
+
+/* ======================================
+   FORM LABELS
+====================================== */
+
+.form-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #E2E6E8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ======================================
+   INPUTS & SELECTS
+====================================== */
+
+.form-control,
+.form-select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 15px;
+    background-color: #191D1F;
+    border: 1px solid #535B60;
+    border-radius: 3px;
+    color: white;
+    font-size: 14px;
+}
+
+.form-control::placeholder {
+    color: #818A90;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #191D1F;
+    border-color: var(--red);
+    color: white;
+    box-shadow: 0 0 0 2px rgba(185, 71, 62, 0.15);
+}
+
+.form-select {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+.form-select option {
+    background: #191D1F;
+    color: white;
+}
+
+.form-control:disabled,
+.form-select:disabled {
+    opacity: 0.6;
+}
+
+/* ======================================
+   ACCOUNT TYPE
+====================================== */
+
+#registerForm .d-flex.flex-wrap.gap-4 {
+    gap: 14px !important;
+}
+
+#registerForm input[type="radio"] {
+    accent-color: var(--red);
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+#registerForm label:has(input[type="radio"]) {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex: 1;
+    min-width: 190px;
+    min-height: 57px;
+    padding: 14px 17px;
+    background: #191D1F;
+    border: 1px solid #535B60;
+    border-radius: 3px;
+    color: #E2E6E8;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+#registerForm label:has(input[type="radio"]:checked) {
+    background: #3C3032;
+    border-color: #D37A71;
+    color: white;
+}
+
+#registerForm label:has(input[type="radio"]):hover {
+    border-color: #D37A71;
+}
+
+/* ======================================
+   WORKSHOP INFORMATION
+====================================== */
+
+#workshopFields {
+    margin-top: 27px;
+    padding-top: 10px;
+}
+
+#workshopFields hr {
+    border: none;
+    border-top: 1px solid #596165;
+    opacity: 1;
+    margin: 10px 0 25px;
+}
+
+#workshopFields h2 {
+    margin: 0 0 12px;
+    color: white;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+#workshopFields > p {
+    margin-bottom: 25px;
+    color: #A9B0B5;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+#workshopFields .form-label {
+    margin-top: 5px;
+}
+
+#workshopFields small,
+#registerForm small {
+    display: block;
+    margin-top: 9px;
+    color: #A9B0B5;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ======================================
+   MESSAGES
+====================================== */
+
+.form-message {
+    margin: 0 0 14px;
+    color: #F1A49E;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.form-message:empty {
+    display: none;
+}
+
+.form-message.info {
+    color: #DCE1E3;
+}
+
+#errorMessage {
+    padding: 14px 17px;
+    margin-bottom: 25px;
+    background: #482B2B;
+    border: 1px solid #9F514B;
+    border-inline-start: 4px solid #D36A60;
+    border-radius: 3px;
+    color: #FFD4D0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ======================================
+   SUBMIT BUTTON
+====================================== */
+
+.register-submit,
+#registerForm button[type="submit"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    min-height: 51px;
+    padding: 14px 20px;
+    background: var(--red) !important;
+    border: none;
+    border-radius: 3px;
+    color: white !important;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.register-submit {
+    justify-content: space-between;
+}
+
+.register-submit:hover,
+#registerForm button[type="submit"]:hover {
+    background: #D15C52 !important;
+}
+
+/* ======================================
+   CARD BOTTOM
+====================================== */
+
+.card-bottom {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #475055;
+    color: #A5ADB1;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.card-bottom i {
+    color: var(--silver);
+    flex-shrink: 0;
+}
+
+#registerForm > p a {
+    color: #E79B92;
+    font-weight: bold;
+}
+
+#registerForm > p a:hover {
+    color: white;
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+.register-footer {
+    background: #111415;
+    border-top: 1px solid #363C40;
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    color: #899197;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* ======================================
+   RTL
+====================================== */
+
+html[dir="rtl"] .register-card {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+html[dir="rtl"] .back-link {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] #registerForm {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* ======================================
+   TABLET
+====================================== */
+
+@media (max-width: 991px) {
+
+    .register-section,
+    main.container.py-5 {
+        padding-top: 65px !important;
+        padding-bottom: 65px !important;
+    }
+
+    .register-card {
+        margin: 0;
+        max-width: 100%;
+    }
+
+    html[dir="rtl"] .register-card {
+        margin: 0;
+    }
+
+}
+
+/* ======================================
+   MOBILE
+====================================== */
+
+@media (max-width: 575px) {
+
+    .register-logo,
+    .navbar-brand img {
+        width: 155px;
+        height: 50px;
+    }
+
+    .header-content {
+        gap: 12px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .language-btn,
+    #languageToggle {
+        padding: 8px 10px;
+    }
+
+    .back-link span {
+        display: none;
+    }
+
+    .back-link i {
+        font-size: 19px;
+    }
+
+    .register-section,
+    main.container.py-5 {
+        padding-top: 45px !important;
+        padding-bottom: 55px !important;
+    }
+
+    .intro-content h1,
+    main h1 {
+        font-size: 37px;
+    }
+
+    .register-card,
+    #registerForm {
+        padding: 27px 21px !important;
+    }
+
+    .register-card h2,
+    #registerForm h2 {
+        font-size: 23px;
+    }
+
+    #registerForm label:has(input[type="radio"]) {
+        min-width: 100%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+/* Style moved from register.html element attribute */
+.register-submit-button {
+    background: #B9473E;
+    color: white;
+}
